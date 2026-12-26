@@ -174,6 +174,16 @@ clay-safari/
 
 欢迎 Issue 和 PR。新动物、新的叫声配方、性能优化、翻译都很欢迎。提交前请跑一遍 `npm run build` 确认无报错。
 
+## Star History
+
+<a href="https://www.star-history.com/?repos=cclank%2Fclay-safari&amp;type=date&amp;legend=top-left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cclank/clay-safari&amp;type=date&amp;theme=dark&amp;legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cclank/clay-safari&amp;type=date&amp;legend=top-left" />
+    <img alt="cclank/clay-safari 的 Star 增长曲线" src="https://api.star-history.com/chart?repos=cclank/clay-safari&amp;type=date&amp;legend=top-left" />
+  </picture>
+</a>
+
 ## 📄 许可证
 
 [MIT](LICENSE) © 2026 lank
